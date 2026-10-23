@@ -1,5 +1,15 @@
 <RCC>
     <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="CalendarPanel.qml">CalendarPanel.qml</file>
+        <file alias="EntryView.qml">EntryView.qml</file>
+        <file alias="Section.qml">Section.qml</file>
+        <file alias="RowList.qml">RowList.qml</file>
+        <file alias="SuggestField.qml">SuggestField.qml</file>
+        <file alias="PunchPicker.qml">PunchPicker.qml</file>
+        <file alias="PhotoViewer.qml">PhotoViewer.qml</file>
+        <file alias="SettingsPopup.qml">SettingsPopup.qml</file>
+        <file alias="HelpOverlay.qml">HelpOverlay.qml</file>
         <file alias="skill.md">skill.md</file>
         <file alias="icons/clear.svg">icons/clear.svg</file>
         <file alias="icons/partly-cloudy.svg">icons/partly-cloudy.svg</file>

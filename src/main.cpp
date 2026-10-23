@@ -57,6 +57,8 @@ int main(int argc, char *argv[]) {
     if (arguments.value(1) == "open")
         arguments.removeAt(1);
 
+    // The dense Material variant fits a day's rows of fields on one screen.
+    qputenv("QT_QUICK_CONTROLS_MATERIAL_VARIANT", "Dense");
     QQuickStyle::setStyle("Material");
 
     Theme theme;

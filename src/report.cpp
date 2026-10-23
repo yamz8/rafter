@@ -170,7 +170,10 @@ public:
             for (int i = 0; i < index; ++i)
                 start += columns[i].share * width();
             const qreal w = columns[index].share * width();
-            return QRectF(rtl ? width() - start - w : start, top, w - pad, height);
+            // Every cell but the first keeps clear of the one before it, so a
+            // right-aligned number never runs into the text beside it.
+            const qreal inset = index ? pad : 0;
+            return QRectF(rtl ? width() - start - w + pad : start + inset, top, w - pad - inset, height);
         };
         auto header = [&] {
             for (int i = 0; i < columns.size(); ++i)
