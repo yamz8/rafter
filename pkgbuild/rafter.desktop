@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Rafter
+Comment=Daily site diary for construction projects
+Comment[da]=Daglig byggedagbog til byggeprojekter
+Comment[de]=Tägliches Bautagebuch für Bauprojekte
+Comment[es]=Bitácora diaria de obra para proyectos de construcción
+Comment[fr]=Journal de chantier quotidien pour les projets de construction
+Exec=rafter open %f
+Icon=rafter
+Terminal=false
+Categories=Office;ProjectManagement;
+Keywords=diary;daily log;site;construction;report;
+MimeType=application/x-rafter;
+StartupWMClass=rafter

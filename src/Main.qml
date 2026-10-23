@@ -17,6 +17,9 @@ ApplicationWindow {
     Material.accent: theme.accent
     Material.roundedScale: theme.radius
 
+    // A field still being typed in is saved before the window goes.
+    onClosing: settle()
+
     readonly property color panel: "#16161a"
     readonly property color line: "#2a2a31"
     readonly property color muted: "#9a9aa3"

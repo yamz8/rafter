@@ -1,1 +1,10 @@
-{}
+{
+  "%n days ago": { "one": "%n day ago", "other": "%n days ago" },
+  "in %n days": { "one": "in %n day", "other": "in %n days" },
+  "%n days recorded": { "one": "%n day recorded", "other": "%n days recorded" },
+  "%n days written": { "one": "%n day written", "other": "%n days written" },
+  "%n linked to this day": { "one": "%n linked to this day", "other": "%n linked to this day" },
+  "%n photos": { "one": "%n photo", "other": "%n photos" },
+  "%n punch item links this week": { "one": "%n punch item link this week", "other": "%n punch item links this week" },
+  "%n workers": { "one": "%n worker", "other": "%n workers" }
+}
