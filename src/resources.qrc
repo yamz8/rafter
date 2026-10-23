@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="skill.md">skill.md</file>
+        <file alias="icons/clear.svg">icons/clear.svg</file>
+        <file alias="icons/partly-cloudy.svg">icons/partly-cloudy.svg</file>
+        <file alias="icons/overcast.svg">icons/overcast.svg</file>
+        <file alias="icons/rain.svg">icons/rain.svg</file>
+        <file alias="icons/storm.svg">icons/storm.svg</file>
+        <file alias="icons/snow.svg">icons/snow.svg</file>
+        <file alias="icons/fog.svg">icons/fog.svg</file>
+        <file alias="icons/wind.svg">icons/wind.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>
